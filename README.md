@@ -5,7 +5,7 @@
 **Agent 知识库**是一套面向「用 AI 做 Agent 应用」的人的中文知识库：从方法论（怎么让 Agent 的产出可信），到技术原理（主流 Agent 产品为什么这样设计），再到实战手册（怎么控制 AI 把自己的想法快速落地）。土豆姐方法论是其中第一个板块，不是全部。
 
 - 在线阅读：https://damengagent.us.ci （Cloudflare Pages 部署，推送 `main` 自动发布）
-- 规模：12 部文档、171 章、约 15.2 万字符，支持全文搜索、目录导航、阅读进度、模板一键复制
+- 规模：12 部文档、198 章、约 20.9 万字符，外加漫画教本两册（每册 12 页，含 PDF 下载），支持全文搜索、目录导航、阅读进度、模板一键复制
 
 ## 仓库结构
 
@@ -29,6 +29,9 @@ agent-knowledge-base/
 │       ├── astra-prompt-methodology.md  # GPT-6.3 Astra 提示词方法论
 │       ├── agent-design-methodology.md  # Agent 设计方法论
 │       └── agent-build-playbook.md      # 控制 AI 落地 Agent 应用实战手册
+├── comics/                    # 板块四 · 漫画教本（逐页图片 + PDF，站点相对路径引用）
+│   ├── vol1/                  # 第一册 · 土豆姐方法论（pages/ 12 页 + poteto-comic-textbook.pdf）
+│   └── vol2/                  # 第二册 · Agent 技术原理（pages/ 12 页 + agent-principles-comic-vol2.pdf）
 └── tools/
     ├── build.py               # 构建脚本：docs/ 原文 → index.html
     └── template.html          # 站点页面模板（样式与前端逻辑）
@@ -69,11 +72,21 @@ Lauren Tan（@poteto，Grok Bot 客户端负责人）的方法论：不让 Agent
 | [Agent 设计方法论](docs/03-playbooks/agent-design-methodology.md) | 从系统框架到软件工程实现、交互设计的完整构思 |
 | [控制 AI 落地实战手册](docs/03-playbooks/agent-build-playbook.md) | 七步流程 + 可复制提示词模板，附完整实战案例 |
 
+### 04 · 漫画教本 `comics/`
+
+土豆老师、阿杰与小圆机器人的四格漫画：每课一页，站点内逐页翻看，也可下载整册 PDF。
+
+| 册 | 内容 | 在线看 | PDF |
+|---|---|---|---|
+| [第一册 · 土豆姐方法论](comics/vol1/storyboard.md) | 0–9 课：信任、验证、纠正消灭——方法论讲成故事 | [封面](comics/vol1/pages/cover.webp) 起逐页 | [poteto-comic-textbook.pdf](comics/vol1/poteto-comic-textbook.pdf) |
+| [第二册 · Agent 技术原理](comics/vol2/storyboard.md) | 三家产品一条链路：隔离、记忆、审批、验证、失败恢复 | [封面](comics/vol2/pages/cover.webp) 起逐页 | [agent-principles-comic-vol2.pdf](comics/vol2/agent-principles-comic-vol2.pdf) |
+
 ## 阅读路径
 
 - **入门线**（先建立判断力）：土豆姐 0–9 课教程 → 三家对比洞察书 → 控制 AI 落地实战手册
 - **原理线**（搞懂产品为什么这样设计）：Muse 原理书 → Grok Bot 原理书 → Dots 原理书 → 仿 Muse 拆解
 - **落地线**（马上动手做自己的 Agent）：控制 AI 落地实战手册 → 土豆姐深度实战版 → Astra 提示词方法论 → Agent 设计方法论
+- **漫画线**（先看故事建立直觉）：漫画第一册 0–9 课 → 漫画第二册 0–9 课 → 再回对应文档深读
 
 ## 部署
 
@@ -91,11 +104,13 @@ Lauren Tan（@poteto，Grok Bot 客户端负责人）的方法论：不让 Agent
 3. 重建站点：`python3 tools/build.py`（输出每部文档的字符数与章数，并生成 `index.html`）
 4. 本地打开 `index.html` 检查目录、搜索与排版后，提交并推送 `main`
 
+漫画更新：页图放 `comics/volN/pages/`（`cover`、`lesson-00`–`lesson-09`、`cheatsheet`，WebP 宽约 1000px），PDF 与 `storyboard.md` 放册目录，在 `tools/build.py` 的 `COMICS` 清单登记后重建；构建会校验每页与 PDF 是否存在。
+
 写作约定：机制层深度优先，带真实案例；数字（字数、章数）以构建脚本实测为准；引用他人观点标注出处，自报数据标注未独立验证。
 
 ## About
 
-Agent 知识库：土豆姐方法论 × Agent 技术原理书 × 落地实战手册。一套从「让产出可信」到「控制 AI 快速落地自己的 Agent 应用」的中文知识库，12 部文档、171 章全文在线阅读。
+Agent 知识库：土豆姐方法论 × Agent 技术原理书 × 落地实战手册 × 漫画教本。一套从「让产出可信」到「控制 AI 快速落地自己的 Agent 应用」的中文知识库，12 部文档、198 章全文与漫画两册在线阅读。
 
 <!-- GitHub About 设置建议
 Description: Agent 知识库：土豆姐方法论、技术原理书与落地实战手册，在线阅读 damengagent.us.ci

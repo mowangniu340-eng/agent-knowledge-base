@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent 知识库 · 方法论 / 技术原理 / 实战手册</title>
-<meta name="description" content="Agent 知识库：AI 名人方法论、Muse / Grok Bot / Dots 技术原理书与落地实战手册，12 部文档全文收录。">
+<title>Agent 知识库 · 方法论 / 技术原理 / 实战手册 / 漫画教本</title>
+<meta name="description" content="Agent 知识库：AI 名人方法论、Muse / Grok Bot / Dots 技术原理书、落地实战手册与漫画教本两册，12 部文档全文收录。">
 <style>
 :root{
  --ink:#161a22;--ink2:#3c4353;--muted:#7a8194;--faint:#a8adbc;
  --paper:#f6f3ec;--card:#fffdf8;--line:#e7e1d3;--line2:#efe9da;
  --navy:#0d1526;--navy2:#16233f;--gold:#c9a35c;--gold2:#e6c887;
- --s1:#b07d2b;--s1bg:#faf1de;--s2:#3f5fb8;--s2bg:#e9eefb;--s3:#1e7a63;--s3bg:#e4f2ec;
+ --s1:#b07d2b;--s1bg:#faf1de;--s2:#3f5fb8;--s2bg:#e9eefb;--s3:#1e7a63;--s3bg:#e4f2ec;--s4:#9a3d6e;--s4bg:#f9e8f1;
  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",Georgia,serif;
  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
  --shadow:0 1px 2px rgba(22,26,34,.05),0 10px 30px -12px rgba(22,26,34,.16);
@@ -40,7 +40,7 @@ nav::-webkit-scrollbar{width:5px}nav::-webkit-scrollbar-thumb{background:#d8d0ba
 nav h3{margin:26px 0 10px;font-size:12px;letter-spacing:.24em;font-weight:700;display:flex;align-items:center;gap:9px}
 nav h3:first-child{margin-top:2px}
 nav h3::after{content:"";flex:1;height:1px;background:var(--line)}
-nav h3.s1{color:var(--s1)}nav h3.s2{color:var(--s2)}nav h3.s3{color:var(--s3)}
+nav h3.s1{color:var(--s1)}nav h3.s2{color:var(--s2)}nav h3.s3{color:var(--s3)}nav h3.s4{color:var(--s4)}
 nav .doc{font-family:var(--serif);font-weight:700;font-size:15px;margin:16px 0 5px;cursor:pointer;color:var(--ink);line-height:1.5}
 nav .doc:hover{color:var(--s1)}
 nav .ch{display:block;color:var(--ink2);text-decoration:none;padding:4.5px 10px;border-radius:7px;font-size:13.5px;cursor:pointer;line-height:1.55;border-left:2px solid transparent}
@@ -82,28 +82,30 @@ main{flex:1;min-width:0;padding:34px 40px 90px}
 .group-head .rule{flex:1;height:1px;background:var(--line);align-self:center}
 .group-head .cnt{font-size:12.5px;color:var(--muted);letter-spacing:.14em}
 .group .desc{color:var(--muted);font-size:14.5px;margin:0 0 20px;max-width:720px}
-.group.s1 .no{color:var(--s1)}.group.s2 .no{color:var(--s2)}.group.s3 .no{color:var(--s3)}
+.group.s1 .no{color:var(--s1)}.group.s2 .no{color:var(--s2)}.group.s3 .no{color:var(--s3)}.group.s4 .no{color:var(--s4)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
 .card{position:relative;background:var(--card);border:1px solid var(--line2);border-radius:18px;padding:24px 24px 20px;cursor:pointer;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;overflow:hidden}
 .card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px}
 .card.s1::before{background:linear-gradient(90deg,var(--s1),var(--gold2))}
 .card.s2::before{background:linear-gradient(90deg,var(--s2),#8fb0f2)}
 .card.s3::before{background:linear-gradient(90deg,var(--s3),#63c7a8)}
+.card.s4::before{background:linear-gradient(90deg,var(--s4),#e08ab8)}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--line)}
 .card .sec{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.2em;padding:3px 10px;border-radius:999px}
 .card.s1 .sec{background:var(--s1bg);color:var(--s1)}
 .card.s2 .sec{background:var(--s2bg);color:var(--s2)}
 .card.s3 .sec{background:var(--s3bg);color:var(--s3)}
+.card.s4 .sec{background:var(--s4bg);color:var(--s4)}
 .card h3{font-family:var(--serif);font-size:19px;line-height:1.5;margin:14px 0 8px;letter-spacing:.02em}
 .card p{color:var(--muted);font-size:13.5px;margin:0}
 .card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--faint)}
 .card .go{font-weight:700;font-size:13px}
-.card.s1 .go{color:var(--s1)}.card.s2 .go{color:var(--s2)}.card.s3 .go{color:var(--s3)}
+.card.s1 .go{color:var(--s1)}.card.s2 .go{color:var(--s2)}.card.s3 .go{color:var(--s3)}.card.s4 .go{color:var(--s4)}
 
 /* ---------- article ---------- */
 article{background:var(--card);border:1px solid var(--line2);border-radius:22px;box-shadow:var(--shadow);padding:52px 60px 44px;max-width:880px;margin:0 auto;font-size:16.5px;line-height:1.95;letter-spacing:.012em;color:#262c38}
 .crumb{font-size:12px;letter-spacing:.2em;font-weight:700;margin:0 0 14px}
-.crumb.s1{color:var(--s1)}.crumb.s2{color:var(--s2)}.crumb.s3{color:var(--s3)}
+.crumb.s1{color:var(--s1)}.crumb.s2{color:var(--s2)}.crumb.s3{color:var(--s3)}.crumb.s4{color:var(--s4)}
 article h1{font-family:var(--serif);font-size:34px;line-height:1.42;margin:0 0 10px;letter-spacing:.03em;color:var(--ink)}
 article .meta{color:var(--faint);font-size:13px;margin:0 0 8px;padding-bottom:24px;border-bottom:1px solid var(--line);letter-spacing:.08em}
 article h2{font-family:var(--serif);font-size:23px;line-height:1.5;margin:2em 0 .8em;padding-left:14px;border-left:4px solid var(--gold);letter-spacing:.03em;color:var(--ink)}
@@ -135,6 +137,19 @@ article hr{border:0;height:1px;background:linear-gradient(90deg,transparent,var(
 .pager button{flex:1;max-width:48%;padding:14px 18px;border-radius:14px;text-align:left;font-size:14.5px;line-height:1.6}
 .pager button.next{text-align:right}
 .pager button small{display:block;color:var(--faint);font-size:11.5px;letter-spacing:.18em;margin-bottom:2px}
+
+/* ---------- comics ---------- */
+.card .cover{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line2);margin-bottom:14px;display:block;background:var(--navy)}
+.comic-wrap{max-width:760px;margin:0 auto}
+.comic-page{width:100%;display:block;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:#fff}
+.comic-tools{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.comic-tools a{text-decoration:none}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px;margin-top:30px}
+.thumbs figure{margin:0;cursor:pointer;text-align:center}
+.thumbs img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:10px;border:2px solid var(--line2);display:block;transition:.18s}
+.thumbs figure:hover img{border-color:var(--gold);transform:translateY(-2px)}
+.thumbs figure.on img{border-color:var(--s4);box-shadow:var(--shadow)}
+.thumbs figcaption{font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.5}
 
 /* ---------- search ---------- */
 .search-head{font-family:var(--serif);font-size:28px;margin:6px 0 22px;letter-spacing:.03em}
@@ -175,9 +190,10 @@ footer .rule{height:1px;background:linear-gradient(90deg,transparent,var(--line)
 <div class="logo" onclick="go('#/')"><span class="mark">知</span><span><b>Agent 知识库</b><small>KNOWLEDGE BASE</small></span></div>
 <input id="q" type="search" placeholder="全文搜索，如：信任阶梯 / 审批门 / 验证"></header>
 <div class="layout"><nav id="nav"></nav><main id="main"></main></div>
-<footer><div class="rule"></div>Agent 知识库 · 方法论 / 技术原理 / 实战手册 —— 不要让 Agent 产出更多，要让产出可信</footer>
+<footer><div class="rule"></div>Agent 知识库 · 方法论 / 技术原理 / 实战手册 / 漫画教本 —— 不要让 Agent 产出更多，要让产出可信</footer>
 <script>
 const DATA=/*__DATA__*/;
+const COMICS=/*__COMICS__*/;
 const TOTAL="__TOTAL__";
 const $=s=>document.querySelector(s);
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
@@ -185,7 +201,8 @@ const readSet=new Set(JSON.parse(localStorage.getItem("akb-read")||"[]"));
 const SEC={
  "01":{cls:"s1",name:"AI 名人",desc:"以人为纲：拆解一线实践者的方法论——土豆姐（Lauren Tan）的信任与验证体系，不让 Agent 产出更多，而是让产出可信。"},
  "02":{cls:"s2",name:"技术原理书",desc:"以产品为纲：Muse、Grok Bot、Dots 三家 Agent 产品的设计原理——隔离、权限、记忆与验证分别放在哪一层，信任锚点在哪里。"},
- "03":{cls:"s3",name:"实战手册",desc:"以落地为纲：人当产品经理与验收官，AI 当工程师——用契约、边界与证据，控制 AI 把自己的 Agent 应用真正做出来。"}};
+ "03":{cls:"s3",name:"实战手册",desc:"以落地为纲：人当产品经理与验收官，AI 当工程师——用契约、边界与证据，控制 AI 把自己的 Agent 应用真正做出来。"},
+ "04":{cls:"s4",name:"漫画教本",desc:"以故事为纲：土豆老师、阿杰与小圆机器人——第一册讲土豆姐方法论，第二册讲三家 Agent 技术原理，每课一页四格，逐页在线看，也可下载 PDF。"}};
 const secOf=d=>SEC[d.section.slice(0,2)]||SEC["01"];
 function inline(s){return esc(s)
  .replace(/`([^`]+)`/g,"<code>$1</code>")
@@ -223,6 +240,11 @@ function buildNav(cur){
   h+=`<div class="doc" onclick="go('#/${d.slug}/0')">${esc(d.short)}</div>`;
   d.chapters.forEach((c,ci)=>{const id=d.slug+"/"+ci;
    h+=`<a class="ch ${cur===id?"on":""} ${readSet.has(id)?"read":""}" onclick="go('#/${id}')">${esc(c.t)}</a>`;});});
+ h+=`<h3 class="s4">04 · 漫画教本</h3>`;
+ COMICS.forEach(c=>{
+  h+=`<div class="doc" onclick="go('#/${c.slug}/0')">${esc(c.title)}</div>`;
+  c.pages.forEach((pg,pi)=>{const id=c.slug+"/"+pi;
+   h+=`<a class="ch ${cur===id?"on":""} ${readSet.has(id)?"read":""}" onclick="go('#/${id}')">${esc(pg.t)}</a>`;});});
  $("#nav").innerHTML=h;}
 function home(){
  buildNav("");
@@ -235,16 +257,21 @@ function home(){
   const readN=d.chapters.filter((c,ci)=>readSet.has(d.slug+"/"+ci)).length;
   groups+=`<div class="card ${secOf(d).cls}" onclick="go('#/${d.slug}/0')"><span class="sec">${d.section}</span><h3>${esc(d.short)}</h3><p>${d.chapters.length} 章 · ${d.chars.toLocaleString()} 字符${readN?` · 已读 ${readN} 章`:""}</p><div class="foot"><span>${readN===d.chapters.length?"已读完 ✓":readN?"阅读中":"未开始"}</span><span class="go">开始阅读 →</span></div></div>`;});
  groups+="</div></section>";
+ const cs=SEC["04"];
+ groups+=`<section class="group s4" id="g-s4"><div class="group-head"><span class="no">04</span><h2>${cs.name}</h2><span class="rule"></span><span class="cnt">${COMICS.length} 册漫画</span></div><p class="desc">${cs.desc}</p><div class="cards">`+
+  COMICS.map(c=>{const readN=c.pages.filter((pg,pi)=>readSet.has(c.slug+"/"+pi)).length;
+   return `<div class="card s4" onclick="go('#/${c.slug}/0')"><img class="cover" src="${c.pages[0].src}" alt="${esc(c.title)}封面" loading="lazy"><span class="sec">04 · 漫画教本</span><h3>${esc(c.title)}</h3><p>${esc(c.desc)}</p><p style="margin-top:8px">${c.pages.length} 页 · 含 PDF 下载${readN?` · 已看 ${readN} 页`:""}</p><div class="foot"><span>${readN===c.pages.length?"已看完 ✓":readN?"阅读中":"未开始"}</span><span class="go">翻开漫画 →</span></div></div>`;}).join("")+
+  "</div></section>";
  const last=localStorage.getItem("akb-last");
  $("#main").innerHTML=`<div class="hero"><p class="eyebrow">AGENT KNOWLEDGE BASE</p>
  <h1>不要让 Agent 产出更多<br>要让产出<em>可信</em></h1>
- <p class="lede">信任先于规模，验证是一切，纠正必须消灭而不是重复。这里沉淀了 <b>AI 名人方法论</b>、<b>三家 Agent 产品技术原理</b> 与 <b>控制 AI 落地的实战手册</b>，拿来直接学习与实战。</p>
+ <p class="lede">信任先于规模，验证是一切，纠正必须消灭而不是重复。这里沉淀了 <b>AI 名人方法论</b>、<b>三家 Agent 产品技术原理</b> 、<b>控制 AI 落地的实战手册</b> 与 <b>漫画教本两册</b>，拿来直接学习与实战。</p>
  <div class="actions">${last?`<button class="btn-gold" onclick="go('${last}')">继续阅读 →</button>`:`<button class="btn-gold" onclick="go('#/${DATA[0].slug}/0')">从第一课开始 →</button>`}
  <button class="btn-ghost" onclick="document.getElementById('g-s2').scrollIntoView({behavior:'smooth'})">浏览技术原理书</button></div>
  <div class="stats"><div class="stat"><b>${DATA.length}</b><span>部文档</span></div>
  <div class="stat"><b>${totalCh}</b><span>章内容</span></div>
  <div class="stat"><b>${TOTAL}</b><span>字符全文</span></div>
- <div class="stat"><b>3</b><span>大板块</span></div></div></div>`+groups;
+ <div class="stat"><b>4</b><span>大板块</span></div></div></div>`+groups;
  window.scrollTo(0,0);}
 function chapter(slug,ci){
  const d=DATA.find(x=>x.slug===slug);if(!d)return home();
@@ -256,6 +283,21 @@ function chapter(slug,ci){
  <h1>${esc(c.t)}</h1><p class="meta">${esc(d.short)} · 第 ${ci+1} / ${d.chapters.length} 章</p>${md(c.md)}
  <div class="readbar"><button class="${readSet.has(id)?"done":""}" onclick="markRead('${id}')">${readSet.has(id)?"已读 ✓（点击取消）":"标为已读"}</button></div>
  <div class="pager">${prev}${next}</div></article>`;window.scrollTo(0,0);$("#nav").classList.remove("open");}
+function comic(slug,pi){
+ const c=COMICS.find(x=>x.slug===slug);if(!c)return home();
+ pi=Math.max(0,Math.min(pi,c.pages.length-1));const pg=c.pages[pi];const id=slug+"/"+pi;
+ buildNav(id);localStorage.setItem("akb-last","#/"+id);
+ const prev=pi>0?`<button onclick="go('#/${slug}/${pi-1}')"><small>← 上一页</small>${esc(c.pages[pi-1].t)}</button>`:"<span></span>";
+ const next=pi<c.pages.length-1?`<button class="next" onclick="go('#/${slug}/${pi+1}')"><small>下一页 →</small>${esc(c.pages[pi+1].t)}</button>`:"<span></span>";
+ $("#main").innerHTML=`<div class="comic-wrap"><p class="crumb s4">04 · 漫画教本</p>
+ <h1 style="font-family:var(--serif);font-size:30px;line-height:1.45;margin:0 0 8px">${esc(pg.t)}</h1>
+ <p style="color:var(--faint);font-size:13px;margin:0 0 20px;letter-spacing:.08em">${esc(c.title)} · 第 ${pi+1} / ${c.pages.length} 页</p>
+ <img class="comic-page" src="${pg.src}" alt="${esc(c.title)} ${esc(pg.t)}">
+ <div class="comic-tools"><a href="${c.pdf}" download><button class="btn-gold">下载整册 PDF</button></a>
+ <button class="${readSet.has(id)?"done":""}" onclick="markRead('${id}')">${readSet.has(id)?"已看 ✓（点击取消）":"标为已看"}</button></div>
+ <div class="pager">${prev}${next}</div>
+ <div class="thumbs">${c.pages.map((p2,i2)=>`<figure class="${i2===pi?"on":""}" onclick="go('#/${slug}/${i2}')"><img src="${p2.src}" alt="${esc(p2.t)}" loading="lazy"><figcaption>${esc(p2.t)}</figcaption></figure>`).join("")}</div></div>`;
+ window.scrollTo(0,0);$("#nav").classList.remove("open");}
 function markRead(id){readSet.has(id)?readSet.delete(id):readSet.add(id);
  localStorage.setItem("akb-read",JSON.stringify([...readSet]));route();}
 function search(q){
@@ -264,13 +306,18 @@ function search(q){
  DATA.forEach(d=>d.chapters.forEach((c,ci)=>{const idx=(c.t+"\n"+c.md).indexOf(q);
   if(idx>=0){const plain=c.md.replace(/[#>*`|-]/g,"");const j=plain.indexOf(q);
    hits.push({d,c,ci,snip:plain.slice(Math.max(0,j-60),j+q.length+90)});}}));
+ COMICS.forEach(c=>c.pages.forEach((pg,pi)=>{
+  if((c.title+" "+pg.t+" 漫画教本").indexOf(q)>=0)
+   hits.push({d:{slug:c.slug,short:c.title},c:{t:pg.t},ci:pi,snip:c.desc});}));
  $("#main").innerHTML=`<h1 class="search-head">搜索 <span>「${esc(q)}」</span> · ${hits.length} 章命中</h1>`+
   (hits.map(h=>`<div class="hit" onclick="go('#/${h.d.slug}/${h.ci}')"><strong>${esc(h.d.short)} · ${esc(h.c.t)}</strong><p>…${esc(h.snip).split(esc(q)).join("<mark>"+esc(q)+"</mark>")}…</p></div>`).join("")||"<p>没有命中，换个关键词试试。</p>");
  window.scrollTo(0,0);}
 function route(){
  const h=location.hash.replace(/^#\/?/,"");
  if(!h)return home();
- const [slug,ci]=h.split("/");chapter(slug,parseInt(ci||"0",10));}
+ const [slug,ci]=h.split("/");
+ if(COMICS.some(c=>c.slug===slug))return comic(slug,parseInt(ci||"0",10));
+ chapter(slug,parseInt(ci||"0",10));}
 $("#q").addEventListener("input",e=>search(e.target.value));
 $("#menuBtn").onclick=()=>$("#nav").classList.toggle("open");
 addEventListener("hashchange",route);
