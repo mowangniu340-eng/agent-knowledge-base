@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agent 知识库 · 土豆姐 + 技术原理书</title>
-<meta name="description" content="土豆姐方法论与 Muse / Grok Bot / Dots 技术原理书，12 部文档全文收录。">
+<title>Agent 知识库 · 方法论 / 技术原理 / 实战手册</title>
+<meta name="description" content="Agent 知识库：土豆姐方法论、Muse / Grok Bot / Dots 技术原理书与落地实战手册，12 部文档全文收录。">
 <style>
 :root{--bg:#0f1420;--panel:#171e2e;--panel2:#1e2740;--text:#e8ecf4;--muted:#9aa6bd;--accent:#6ea8fe;--accent2:#ffb86b;--border:#2a3550}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
@@ -91,7 +91,7 @@ function home(){
  let cards=DATA.map(d=>`<div class="card" onclick="go('#/${d.slug}/0')"><div class="sec">${d.section}</div><h2>${esc(d.short)}</h2><p>${d.chapters.length} 章 · ${d.chars.toLocaleString()} 字符</p></div>`).join("");
  const last=localStorage.getItem("akb-last");
  $("#main").innerHTML=`<div class="hero"><h1>Agent 知识库</h1>
- <p>土豆姐方法论 + 技术原理书，12 部文档全文收录，共 ${TOTAL} 字符、${DATA.reduce((a,d)=>a+d.chapters.length,0)} 章。</p>
+ <p>三大板块——01 土豆姐方法论、02 技术原理书、03 实战手册，12 部文档全文收录，共 ${TOTAL} 字符、${DATA.reduce((a,d)=>a+d.chapters.length,0)} 章。</p>
  <p>总纲：不要让 Agent 产出更多，要让产出可信——信任先于规模，验证是一切，纠正必须消灭。</p>
  ${last?`<p><button onclick="go('${last}')">继续阅读 →</button></p>`:""}</div>
  <div class="cards">${cards}</div>`;window.scrollTo(0,0);}
