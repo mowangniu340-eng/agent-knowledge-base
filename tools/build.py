@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Agent 知识库 static site from the markdown sources in docs/.
 
-The repository is self-contained: sources live in docs/01-poteto,
+The repository is self-contained: sources live in docs/01-ai-figures/poteto,
 docs/02-principles and docs/03-playbooks. Running this script regenerates
 the single-file site at index.html (repo root, Cloudflare Pages output).
 """
@@ -13,10 +13,10 @@ DOCS_DIR = ROOT / "docs"
 
 # (section, slug, path relative to docs/, short title)
 DOCS = [
-    # 01 · 土豆姐方法论 — Lauren Tan (@poteto) 的信任与验证方法论
-    ("01 · 土豆姐方法论", "poteto-tutorial", "01-poteto/poteto-tutorial.md", "土豆姐教程 0–9 课"),
-    ("01 · 土豆姐方法论", "poteto-playbook", "01-poteto/poteto-playbook.md", "土豆姐深度实战版"),
-    ("01 · 土豆姐方法论", "poteto-methodology", "01-poteto/poteto-methodology.md", "土豆姐方法论宝典"),
+    # 01 · AI 名人 — Lauren Tan (@poteto) 的信任与验证方法论
+    ("01 · AI 名人", "poteto-tutorial", "01-ai-figures/poteto/poteto-tutorial.md", "土豆姐教程 0–9 课"),
+    ("01 · AI 名人", "poteto-playbook", "01-ai-figures/poteto/poteto-playbook.md", "土豆姐深度实战版"),
+    ("01 · AI 名人", "poteto-methodology", "01-ai-figures/poteto/poteto-methodology.md", "土豆姐方法论宝典"),
     # 02 · 技术原理书 — 主流 Agent 产品的设计原理与拆解
     ("02 · 技术原理书", "muse-design-principles", "02-principles/muse-design-principles.md", "Muse 设计技术原理书"),
     ("02 · 技术原理书", "grok-bot-design-principles", "02-principles/grok-bot-design-principles.md", "Grok Bot 设计技术原理书"),

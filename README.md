@@ -14,7 +14,7 @@ agent-knowledge-base/
 ├── README.md                  # 本文件：定位、结构、内容地图、阅读路径
 ├── index.html                 # 构建产物：自包含单文件站点（勿手改，由 tools/build.py 生成）
 ├── docs/                      # 全部源文档（Markdown 原文，站点内容的唯一来源）
-│   ├── 01-poteto/             # 板块一 · 土豆姐方法论（3 部）
+│   ├── 01-ai-figures/poteto/             # 板块一 · 土豆姐方法论（3 部）
 │   │   ├── poteto-tutorial.md        # 0–9 课教程
 │   │   ├── poteto-playbook.md        # 深度实战版
 │   │   └── poteto-methodology.md     # 方法论宝典
@@ -36,7 +36,7 @@ agent-knowledge-base/
 
 ## 内容地图
 
-### 01 · 土豆姐方法论 `docs/01-poteto/`
+### 01 · AI 名人 `docs/01-ai-figures/poteto/`
 
 Lauren Tan（@poteto，Grok Bot 客户端负责人）的方法论：不让 Agent 产出更多，而是让产出可信。
 
